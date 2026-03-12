@@ -1,5 +1,24 @@
 {
+  "name": "day-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamshrey1502/Backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/iamshrey1502/Backend/issues"
+  },
+  "homepage": "https://github.com/iamshrey1502/Backend#readme",
   "dependencies": {
-    "cat-me": "^1.0.3"
+    "express": "^5.2.1"
   }
 }
